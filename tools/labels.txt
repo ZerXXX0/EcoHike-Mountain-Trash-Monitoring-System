@@ -1,0 +1,11 @@
+# Trash class labels for YOLOv12 model
+# One class per line
+plastic_bottle
+can
+paper
+plastic_bag
+wrapper
+cigarette
+glass
+organic
+other
